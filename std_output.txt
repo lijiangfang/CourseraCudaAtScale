@@ -1,0 +1,64 @@
+Input Directory:./inputs
+Output Directory:./outputs
+Iput File Names:
+n01514668_cock.JPEG
+n02128925_jaguar.JPEG
+n02106662_German_shepherd.JPEG
+n02129604_tiger.JPEG
+n02443114_polecat.JPEG
+n02536864_coho.JPEG
+n02412080_ram.JPEG
+n02114548_white_wolf.JPEG
+n01820546_lorikeet.JPEG
+n01631663_eft.JPEG
+n02206856_bee.JPEG
+n02437312_Arabian_camel.JPEG
+n02504458_African_elephant.JPEG
+n02481823_chimpanzee.JPEG
+n02415577_bighorn.JPEG
+n01531178_goldfinch.JPEG
+n02437616_llama.JPEG
+n01614925_bald_eagle.JPEG
+n02510455_giant_panda.JPEG
+n01622779_great_grey_owl.JPEG
+n02494079_squirrel_monkey.JPEG
+n01498041_stingray.JPEG
+n02317335_starfish.JPEG
+n01491361_tiger_shark.JPEG
+n02129165_lion.JPEG
+n01440764_tench.JPEG
+n01641577_bullfrog.JPEG
+n02114367_timber_wolf.JPEG
+n02408429_water_buffalo.JPEG
+n01697457_African_crocodile.JPEG
+Output to:o_n01514668_cock.JPEG
+Output to:o_n02128925_jaguar.JPEG
+Output to:o_n02106662_German_shepherd.JPEG
+Output to:o_n02129604_tiger.JPEG
+Output to:o_n02443114_polecat.JPEG
+Output to:o_n02536864_coho.JPEG
+Output to:o_n02412080_ram.JPEG
+Output to:o_n02114548_white_wolf.JPEG
+Output to:o_n01820546_lorikeet.JPEG
+Output to:o_n01631663_eft.JPEG
+Output to:o_n02206856_bee.JPEG
+Output to:o_n02437312_Arabian_camel.JPEG
+Output to:o_n02504458_African_elephant.JPEG
+Output to:o_n02481823_chimpanzee.JPEG
+Output to:o_n02415577_bighorn.JPEG
+Output to:o_n01531178_goldfinch.JPEG
+Output to:o_n02437616_llama.JPEG
+Output to:o_n01614925_bald_eagle.JPEG
+Output to:o_n02510455_giant_panda.JPEG
+Output to:o_n01622779_great_grey_owl.JPEG
+Output to:o_n02494079_squirrel_monkey.JPEG
+Output to:o_n01498041_stingray.JPEG
+Output to:o_n02317335_starfish.JPEG
+Output to:o_n01491361_tiger_shark.JPEG
+Output to:o_n02129165_lion.JPEG
+Output to:o_n01440764_tench.JPEG
+Output to:o_n01641577_bullfrog.JPEG
+Output to:o_n02114367_timber_wolf.JPEG
+Output to:o_n02408429_water_buffalo.JPEG
+Output to:o_n01697457_African_crocodile.JPEG
+Processing complete. Check directory for output files.
