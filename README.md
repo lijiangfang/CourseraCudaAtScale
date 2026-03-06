@@ -16,6 +16,8 @@ to run:
     or
     ./imgPP -inputD ./inputs -outputD ./outputs -files f1.jpeg,f2.jpeg,...
     
-    by default, input and output directories are current directory (.). If -files is not specified, the program will enumerate all .jpeg and .jpg files in the input directory as input files.
+    by default, input and output directories are current directory (.). 
+    
+    If -files is not specified, the program will enumerate all .jpeg and .jpg files in the input directory as input files.
 
     
